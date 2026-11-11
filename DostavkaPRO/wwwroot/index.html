@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ДоставкаПРО — доставка любимой еды</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header class="top"><a class="brand" href="/">◉ <b>ДоставкаПРО</b></a><nav><a href="/">Главная</a><a href="#catalog">Каталог</a><a href="#popular">Акции</a><a href="#footer">Контакты</a></nav><div class="head-actions"><button id="loginBtn" class="outline">Войти</button><button id="cartBtn" class="outline">Корзина (<span id="cartCount">0</span>)</button></div></header>
+<main><div class="crumb">Главная</div><section class="hero"><h1>Доставка любимой еды</h1><p>Заказывайте любимые блюда из лучших ресторанов города</p><div class="searchline"><input id="search" placeholder="⌕  Найти пиццу, суши, бургеры..."><button class="dark" id="searchBtn">Найти</button><button class="outline" id="addressBtn">Адрес доставки⌄</button></div></section>
+<section id="popular"><h2>Популярные категории</h2><div class="categories" id="categories"></div></section>
+<section id="catalog"><h2>Популярные блюда</h2><div class="toolbar"><span id="catalogCaption">Выберите блюдо</span><select id="sort"><option value="">Сначала популярные</option><option value="price_asc">Сначала дешевле</option><option value="price_desc">Сначала дороже</option></select></div><div class="products" id="products"></div></section>
+<section id="account" class="panel hidden"><h2>Личный кабинет</h2><div id="accountContent"></div></section>
+<section id="staff" class="panel hidden"><h2>Панель сотрудника</h2><div id="staffContent"></div></section>
+</main><footer id="footer"><div><h3>ДоставкаПРО</h3>Доставка любимой еды</div><div><h3>Информация</h3>О нас · Доставка · Оплата</div><div><h3>Контакты</h3>Телефон · Социальные сети</div></footer>
+<div class="modal hidden" id="modal"><div class="dialog"><button class="close" id="closeModal">×</button><div id="modalContent"></div></div></div><div class="toast" id="toast"></div>
+<script src="/app.js"></script></body></html>
