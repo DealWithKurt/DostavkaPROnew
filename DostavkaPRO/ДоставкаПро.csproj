@@ -4,6 +4,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>DostavkaPro</RootNamespace>
+    <AssemblyName>DostavkaPro</AssemblyName>
     <!-- Проект собран под .NET 8; при наличии только более новой среды
          выполнения разрешаем запуск на ней (локальный учебный сценарий). -->
     <RollForward>LatestMajor</RollForward>
