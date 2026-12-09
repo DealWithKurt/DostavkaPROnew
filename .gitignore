@@ -12,11 +12,20 @@
 *.db
 *.db-shm
 *.db-wal
+*.db.legacy-*.bak
 
 # React
 frontend/node_modules/
 frontend/dist/
+frontend/.tmp/
+frontend/.env
+frontend/.env.local
 npm-debug.log*
+
+# Tests
+TestResults/
+*.trx
+coverage.*
 
 # OS
 .DS_Store
