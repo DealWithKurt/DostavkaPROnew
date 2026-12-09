@@ -392,16 +392,83 @@ body {
     linear-gradient(150deg, #2e1065, #6d28d9 55%, #9333ea);
 }
 
+.auth-page {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.auth-page__visual-inner {
+  padding: clamp(30px, 3.1vw, 56px);
+}
+
+.auth-promo {
+  max-width: 580px;
+}
+
 .auth-promo h2 {
+  font-size: clamp(38px, 3vw, 52px);
   letter-spacing: -1px;
 }
 
+.auth-promo p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.auth-promo__features div {
+  font-size: 14.5px;
+}
+
+.auth-collage {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 12px;
+  width: fit-content;
+  max-width: 100%;
+  height: auto;
+  margin-top: 36px;
+}
+
 .auth-collage img {
+  position: static;
+  flex: 0 0 auto;
+  width: clamp(104px, 8.5vw, 150px);
+  height: clamp(86px, 7vw, 122px);
   border-color: rgba(255, 255, 255, 0.85);
+}
+
+.auth-collage img:nth-child(1),
+.auth-collage img:nth-child(2),
+.auth-collage img:nth-child(3) {
+  top: auto;
+  left: auto;
+}
+
+.auth-collage__note {
+  position: static;
+  flex: 0 0 auto;
+  align-self: flex-start;
+  margin: 14px 0 0 6px;
+  padding: 10px 14px;
+}
+
+.auth-collage__note strong {
+  font-size: 16px;
+}
+
+.auth-collage__note span {
+  font-size: 9.5px;
 }
 
 .auth-page__form {
   background: #ffffff;
+}
+
+@media (max-width: 1180px) {
+  .auth-collage img {
+    width: 96px;
+    height: 80px;
+  }
 }
 
 /* ---------- Личный кабинет ---------- */
