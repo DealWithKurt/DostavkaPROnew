@@ -41,7 +41,7 @@
 
 .catalog-search:focus-within {
   border-color: var(--brand);
-  box-shadow: 0 0 0 4px rgba(0, 91, 255, 0.08);
+  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.08);
 }
 
 .catalog-search > svg {
@@ -288,7 +288,7 @@
   align-items: center;
   gap: 5px;
   padding: 5px 8px;
-  border: 1px solid rgba(0, 91, 255, 0.14);
+  border: 1px solid rgba(124, 58, 237, 0.14);
   border-radius: 7px;
   background: var(--brand-soft);
   color: var(--brand);
@@ -833,9 +833,9 @@
   position: relative;
   overflow: hidden;
   background:
-    radial-gradient(700px 500px at 85% 8%, rgba(0, 162, 255, 0.5), transparent 58%),
-    radial-gradient(600px 600px at 0% 100%, rgba(0, 162, 255, 0.2), transparent 60%),
-    linear-gradient(150deg, #003ba8, #005bff 52%, #008dff);
+    radial-gradient(700px 500px at 85% 8%, rgba(168, 85, 247, 0.5), transparent 58%),
+    radial-gradient(600px 600px at 0% 100%, rgba(168, 85, 247, 0.2), transparent 60%),
+    linear-gradient(150deg, #3B0764, #7C3AED 52%, #6B21A8);
   color: var(--white);
 }
 
@@ -869,7 +869,7 @@
 }
 
 .auth-logo .logo__text span {
-  color: #9fd4ff;
+  color: #D8C2FF;
 }
 
 .auth-promo {
@@ -907,7 +907,7 @@
 }
 
 .auth-promo__features svg {
-  color: #8fd0ff;
+  color: #C4A7FF;
 }
 
 .auth-collage {
@@ -1352,7 +1352,7 @@
 }
 
 .order-card.is-open {
-  border-color: rgba(0, 91, 255, 0.22);
+  border-color: rgba(124, 58, 237, 0.22);
 }
 
 .order-card__head {
@@ -1684,7 +1684,7 @@
 .admin-nav__item.is-active {
   background: var(--brand);
   color: var(--white);
-  box-shadow: 0 8px 18px rgba(0, 91, 255, 0.2);
+  box-shadow: 0 8px 18px rgba(124, 58, 237, 0.2);
 }
 
 .admin-nav__item--danger {
@@ -2437,7 +2437,7 @@
   gap: 12px;
   margin-bottom: 18px;
   padding: 14px 16px;
-  border: 1px solid rgba(0, 91, 255, 0.14);
+  border: 1px solid rgba(124, 58, 237, 0.14);
   border-radius: 13px;
   background: var(--brand-softer);
 }
@@ -2775,7 +2775,7 @@
 
 .assign-box {
   padding: 14px;
-  border: 1px solid rgba(0, 91, 255, 0.16);
+  border: 1px solid rgba(124, 58, 237, 0.16);
   border-radius: 12px;
   background: var(--brand-softer);
 }

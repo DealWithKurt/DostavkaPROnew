@@ -492,14 +492,14 @@ export default function ProductsPage() {
               label="Ссылка на изображение"
               htmlFor="product-image"
               className="form-grid__wide"
-              hint="Можно указать /images/products/milk.svg или внешний URL"
+              hint="Можно указать /images/products/milk.jpg или внешний URL"
             >
               <input
                 id="product-image"
                 className="input"
                 value={form.imageUrl}
                 onChange={(event) => update('imageUrl', event.target.value)}
-                placeholder="/images/products/milk.svg"
+                placeholder="/images/products/milk.jpg"
               />
             </Field>
 

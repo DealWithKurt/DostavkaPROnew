@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { MapPin } from 'lucide-react';
+import { ChevronRight, MapPin } from 'lucide-react';
 import Modal from './Modal';
 import Field from './Field';
 import { useAddress } from '../context/AddressContext';
@@ -70,10 +70,14 @@ export default function AddressModal() {
             <button
               key={item}
               type="button"
-              className="quick-address"
+              className={`quick-address ${value === item ? 'is-selected' : ''}`}
               onClick={() => setValue(item)}
             >
-              {item}
+              <span className="quick-address__icon">
+                <MapPin size={16} />
+              </span>
+              <span className="quick-address__text">{item}</span>
+              <ChevronRight className="quick-address__arrow" size={16} />
             </button>
           ))}
         </div>

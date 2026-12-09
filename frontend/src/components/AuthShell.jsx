@@ -38,9 +38,9 @@ export default function AuthShell({ children, title, subtitle }) {
           </div>
 
           <div className="auth-collage" aria-hidden="true">
-            <img src="/images/products/apples.svg" alt="" />
-            <img src="/images/products/cheese.svg" alt="" />
-            <img src="/images/products/bread.svg" alt="" />
+            <img src="/images/products/apples.jpg" alt="" />
+            <img src="/images/products/cheese.jpg" alt="" />
+            <img src="/images/products/bread.jpg" alt="" />
             <div className="auth-collage__note">
               <strong>25 мин</strong>
               <span>средняя доставка</span>

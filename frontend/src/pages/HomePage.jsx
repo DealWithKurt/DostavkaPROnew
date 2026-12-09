@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
   ArrowRight,
-  BadgeCheck,
   Clock3,
   CreditCard,
   MapPin,
@@ -168,40 +167,25 @@ export default function HomePage() {
           </div>
 
           <div className="hero__visual" aria-hidden="true">
-            <div className="hero__blob" />
             <div className="hero-card hero-card--main">
-              <img src="/images/products/milk.svg" alt="" />
+              <img src="/images/products/milk.jpg" alt="" />
               <div className="hero-card__caption">
                 <span>Свежесть каждое утро</span>
                 <strong>Молочные продукты</strong>
               </div>
             </div>
             <div className="hero-card hero-card--small hero-card--apples">
-              <img src="/images/products/apples.svg" alt="" />
+              <img src="/images/products/apples.jpg" alt="" />
               <div>
                 <span>Яблоки Гала</span>
                 <strong>119,90 ₽</strong>
               </div>
             </div>
             <div className="hero-card hero-card--small hero-card--bread">
-              <img src="/images/products/bread.svg" alt="" />
+              <img src="/images/products/bread.jpg" alt="" />
               <div>
                 <span>Хлеб бородинский</span>
                 <strong>69,90 ₽</strong>
-              </div>
-            </div>
-            <div className="hero-badge hero-badge--delivery">
-              <Truck size={20} />
-              <div>
-                <strong>25 минут</strong>
-                <span>и заказ у вас</span>
-              </div>
-            </div>
-            <div className="hero-badge hero-badge--rating">
-              <BadgeCheck size={20} />
-              <div>
-                <strong>4,9 из 5</strong>
-                <span>оценка покупателей</span>
               </div>
             </div>
           </div>
@@ -323,10 +307,7 @@ export default function HomePage() {
               </Link>
             </div>
             <div className="promo-banner__visual">
-              <img src="/images/products/tomatoes.svg" alt="" />
-              <img src="/images/products/chicken-breast.svg" alt="" />
-              <img src="/images/products/spaghetti.svg" alt="" />
-              <img src="/images/products/coffee.svg" alt="" />
+              <img src="/images/products/tomatoes.jpg" alt="" />
             </div>
           </div>
         </div>

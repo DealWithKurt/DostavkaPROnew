@@ -113,7 +113,7 @@ public static class SeedData
                     Price = seed.Price,
                     StockQuantity = seed.Stock,
                     Unit = seed.Unit,
-                    ImageUrl = $"/images/products/{seed.Image}.svg",
+                    ImageUrl = $"/images/products/{seed.Image}.jpg",
                     CategoryId = category.Id,
                     IsActive = true,
                     IsFeatured = seed.Featured
@@ -122,6 +122,12 @@ public static class SeedData
 
             await db.SaveChangesAsync();
         }
+
+        // В старых демо-базах изображения были SVG-иллюстрациями.
+        // После перехода на фотографии заменяем расширение у существующих записей.
+        await db.Database.ExecuteSqlRawAsync(
+            "UPDATE Products SET ImageUrl = replace(ImageUrl, '.svg', '.jpg') " +
+            "WHERE ImageUrl LIKE '/images/products/%.svg'");
 
         if (!await db.Orders.AnyAsync())
         {

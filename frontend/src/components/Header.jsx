@@ -75,16 +75,6 @@ export default function Header() {
 
   return (
     <header className="header">
-      <div className="topbar">
-        <div className="container topbar__inner">
-          <span>Свежие продукты и доставка от 25 минут</span>
-          <div className="topbar__links">
-            <Link to="/#delivery">Условия доставки</Link>
-            <a href="tel:88005553535">8 800 555-35-35</a>
-          </div>
-        </div>
-      </div>
-
       <div className="header__inner container">
         <button
           type="button"

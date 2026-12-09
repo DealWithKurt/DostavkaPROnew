@@ -1,14 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Изображение товара">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 570" role="img" aria-label="Изображение товара">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#F2F6FC"/>
-      <stop offset="1" stop-color="#E1EAF7"/>
+      <stop offset="0" stop-color="#F4EEFF"/>
+      <stop offset="1" stop-color="#E7DBFF"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#A855F7"/>
     </linearGradient>
   </defs>
-  <rect width="800" height="600" fill="url(#bg)"/>
-  <circle cx="680" cy="90" r="160" fill="#ffffff" opacity=".5"/>
-  <text x="400" y="330" font-size="220" text-anchor="middle" dominant-baseline="middle"
-        font-family="Segoe UI Emoji, Apple Color Emoji, Noto Color Emoji, sans-serif">🛍️</text>
-  <text x="400" y="535" font-size="26" text-anchor="middle" fill="#7A8BA6"
-        font-family="Manrope, Segoe UI, sans-serif" letter-spacing="2">ДОСТАВКАПРО</text>
+  <rect width="760" height="570" fill="url(#bg)"/>
+  <circle cx="660" cy="90" r="150" fill="#ffffff" opacity=".45"/>
+  <circle cx="90" cy="520" r="180" fill="#ffffff" opacity=".3"/>
+  <rect x="280" y="210" width="200" height="150" rx="28" fill="#ffffff" opacity=".9"/>
+  <rect x="305" y="235" width="150" height="100" rx="16" fill="url(#accent)" opacity=".16"/>
+  <circle cx="350" cy="270" r="14" fill="url(#accent)"/>
+  <path d="M305 320l42-43 30 30 24-22 54 55H305z" fill="url(#accent)" opacity=".55"/>
+  <text x="380" y="420" font-size="25" text-anchor="middle" fill="#6D4AA8"
+        font-family="Manrope, Segoe UI, sans-serif" font-weight="700" letter-spacing="1.6">ДОСТАВКАПРО</text>
 </svg>

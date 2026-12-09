@@ -1,0 +1,641 @@
+/* ============================================================
+   Фиолетовая тема и упрощённое оформление.
+   Подключается после базовых стилей и переопределяет акценты.
+   ============================================================ */
+
+:root {
+  --brand: #7c3aed;
+  --brand-600: #6d28d9;
+  --brand-2: #a855f7;
+  --brand-soft: #f3edff;
+  --brand-softer: #fbf8ff;
+  --ink: #1c1329;
+  --ink-2: #2d2140;
+  --muted: #6f6680;
+  --muted-2: #9c93ac;
+  --line: #ece6f5;
+  --line-strong: #dcd1ec;
+  --bg: #f8f6fc;
+  --purple: #a855f7;
+  --purple-soft: #f5edff;
+  --shadow-sm: 0 1px 2px rgba(40, 20, 70, 0.04);
+  --shadow: 0 8px 24px rgba(50, 25, 90, 0.07);
+  --shadow-lg: 0 18px 50px rgba(40, 20, 80, 0.12);
+  --radius: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+}
+
+body {
+  background: #ffffff;
+}
+
+/* ---------- Шапка: убираем лишний верхний бар ---------- */
+
+.header {
+  box-shadow: none;
+}
+
+.header__inner {
+  height: 74px;
+}
+
+.header__link {
+  padding: 25px 0;
+}
+
+.header__link::after {
+  bottom: 16px;
+}
+
+.logo__mark {
+  border-radius: 12px;
+  background: var(--brand);
+  box-shadow: none;
+}
+
+.address-button:hover,
+.cart-button:hover {
+  background: var(--brand-soft);
+}
+
+.cart-button__badge {
+  background: var(--brand);
+}
+
+/* ---------- Кнопки ---------- */
+
+.button {
+  border-radius: 10px;
+}
+
+.button--primary {
+  background: var(--brand);
+  box-shadow: none;
+}
+
+.button--primary:hover:not(:disabled) {
+  background: var(--brand-600);
+  box-shadow: none;
+}
+
+.button--secondary {
+  border-color: var(--line-strong);
+}
+
+.button--secondary:hover:not(:disabled) {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+
+.button--light {
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow: none;
+}
+
+/* ---------- Главный экран ---------- */
+
+.hero {
+  padding: 58px 0 72px;
+  background:
+    radial-gradient(700px 420px at 90% 0%, rgba(168, 85, 247, 0.08), transparent 68%),
+    linear-gradient(180deg, #fbf8ff 0%, #ffffff 100%);
+}
+
+.hero__title {
+  font-size: clamp(40px, 4.8vw, 60px);
+  letter-spacing: -1.8px;
+}
+
+.hero__title span {
+  background: none;
+  -webkit-background-clip: initial;
+  background-clip: initial;
+  color: var(--brand);
+  -webkit-text-fill-color: currentColor;
+}
+
+.hero__text {
+  max-width: 470px;
+}
+
+.hero-search {
+  box-shadow: 0 10px 30px rgba(48, 24, 90, 0.07);
+}
+
+.hero__visual {
+  height: 470px;
+}
+
+.hero__visual::before {
+  position: absolute;
+  inset: 35px 8px 18px 70px;
+  border-radius: 28px;
+  background: #f4edff;
+  content: '';
+}
+
+.hero-card {
+  z-index: 1;
+  border: 1px solid #eee6fb;
+  box-shadow: var(--shadow);
+}
+
+.hero-card--main {
+  right: 22px;
+  bottom: 26px;
+  width: 300px;
+}
+
+.hero-card--main img {
+  height: 275px;
+}
+
+.hero-card--small {
+  width: 195px;
+  padding: 9px;
+  border-radius: 13px;
+}
+
+.hero-card--small img {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+}
+
+.hero-card--apples {
+  top: 38px;
+  left: 0;
+}
+
+.hero-card--bread {
+  top: 0;
+  right: 0;
+}
+
+.hero-card__caption {
+  padding: 13px 15px 15px;
+}
+
+.hero__stats strong {
+  font-size: 19px;
+}
+
+/* ---------- Полосы преимуществ ---------- */
+
+.benefits {
+  background: #ffffff;
+}
+
+.benefit {
+  padding: 21px 20px;
+}
+
+.benefit__icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+/* ---------- Секции и категории ---------- */
+
+.section {
+  padding: 64px 0;
+}
+
+.section__title {
+  font-size: 30px;
+  letter-spacing: -0.5px;
+}
+
+.section__eyebrow {
+  color: var(--brand);
+}
+
+.category-card,
+.category-card--dairy,
+.category-card--fresh,
+.category-card--meat,
+.category-card--drinks,
+.category-card--grocery,
+.category-card--sweets,
+.category-card--bakery,
+.category-card--frozen,
+.category-card--other {
+  min-height: 92px;
+  border: 1px solid #ede5f8;
+  border-radius: 14px;
+  background: #fbf8ff;
+}
+
+.category-card:hover {
+  border-color: var(--brand);
+  box-shadow: none;
+  transform: translateY(-2px);
+}
+
+.category-card__emoji {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #ffffff;
+  font-size: 24px;
+}
+
+.category-card__arrow {
+  color: var(--brand);
+  opacity: 0.65;
+}
+
+.category-card--skeleton {
+  border-color: transparent;
+  background: linear-gradient(90deg, #f4eefc 25%, #fbf8ff 50%, #f4eefc 75%);
+  background-size: 200% 100%;
+}
+
+/* ---------- Карточки товаров ---------- */
+
+.product-card {
+  border-color: var(--line);
+  border-radius: 16px;
+}
+
+.product-card:hover {
+  border-color: rgba(124, 58, 237, 0.35);
+  box-shadow: var(--shadow);
+  transform: translateY(-2px);
+}
+
+.product-card__media {
+  aspect-ratio: 4 / 3;
+}
+
+.product-card__media .product-image {
+  object-fit: cover;
+}
+
+.product-card__body {
+  padding: 13px 14px 14px;
+}
+
+.product-card__price strong {
+  font-size: 16px;
+}
+
+.add-button {
+  border-radius: 10px;
+  background: var(--brand);
+  box-shadow: none;
+}
+
+.add-button:hover:not(:disabled) {
+  background: var(--brand-600);
+}
+
+.product-card__badges .badge--accent,
+.badge--accent {
+  background: var(--brand);
+}
+
+/* ---------- Промо-баннер ---------- */
+
+.promo-banner {
+  grid-template-columns: minmax(0, 1fr) 330px;
+  padding: 36px 40px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #4c1d95, #7c3aed);
+}
+
+.promo-banner::after {
+  display: none;
+}
+
+.promo-banner h2 {
+  font-size: 30px;
+}
+
+.promo-banner__visual {
+  display: block;
+  height: auto;
+}
+
+.promo-banner__visual img {
+  position: static;
+  width: 100%;
+  height: 220px;
+  border: 0;
+  border-radius: 16px;
+  object-fit: cover;
+  transform: none;
+  box-shadow: 0 16px 34px rgba(26, 6, 55, 0.24);
+}
+
+/* ---------- Информационные блоки ---------- */
+
+.step-card,
+.info-card {
+  border-radius: 14px;
+  box-shadow: none;
+}
+
+.step-card {
+  padding: 24px;
+}
+
+.step-card__number {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+.info-card {
+  padding: 22px;
+}
+
+.info-card__icon {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+/* ---------- Подвал ---------- */
+
+.footer {
+  margin-top: 28px;
+  background: #1b1129;
+}
+
+.footer__tagline,
+.footer__column a,
+.footer__contact {
+  color: #b9accb;
+}
+
+.footer__column a:hover {
+  color: #ffffff;
+}
+
+.footer__contact svg {
+  color: #c4a7ff;
+}
+
+.social:hover {
+  background: var(--brand);
+}
+
+/* ---------- Авторизация ---------- */
+
+.auth-page__visual {
+  background:
+    radial-gradient(700px 500px at 85% 8%, rgba(168, 85, 247, 0.45), transparent 58%),
+    radial-gradient(600px 600px at 0% 100%, rgba(168, 85, 247, 0.16), transparent 60%),
+    linear-gradient(150deg, #2e1065, #6d28d9 55%, #9333ea);
+}
+
+.auth-promo h2 {
+  letter-spacing: -1px;
+}
+
+.auth-collage img {
+  border-color: rgba(255, 255, 255, 0.85);
+}
+
+.auth-page__form {
+  background: #ffffff;
+}
+
+/* ---------- Личный кабинет ---------- */
+
+.profile-stat,
+.profile-card,
+.profile-nav {
+  border-radius: 14px;
+}
+
+.profile-stat__icon--blue,
+.profile-stat__icon--purple {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+.orders-tab.is-active {
+  background: var(--brand);
+}
+
+.order-card {
+  border-radius: 14px;
+}
+
+.order-step.is-done::before,
+.order-step.is-done .order-step__dot {
+  background: var(--brand);
+  border-color: var(--brand);
+}
+
+/* ---------- Панель сотрудника ---------- */
+
+.admin-shell {
+  background: #f8f6fc;
+}
+
+.admin-sidebar {
+  border-color: var(--line);
+}
+
+.admin-nav__item.is-active {
+  background: var(--brand);
+  box-shadow: none;
+}
+
+.admin-card {
+  border-radius: 14px;
+  box-shadow: none;
+}
+
+.stat-card {
+  border-radius: 13px;
+}
+
+.stat-card__icon {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+.quick-action__icon--blue,
+.stat-card--orange .stat-card__icon,
+.stat-card--green .stat-card__icon,
+.stat-card--purple .stat-card__icon {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+.quick-action:hover {
+  box-shadow: var(--shadow-sm);
+}
+
+.admin-topbar {
+  background: rgba(255, 255, 255, 0.96);
+}
+
+.category-admin,
+.category-admin--dairy,
+.category-admin--fresh,
+.category-admin--meat,
+.category-admin--drinks,
+.category-admin--grocery,
+.category-admin--sweets,
+.category-admin--bakery,
+.category-admin--frozen {
+  border-radius: 13px;
+  background: #fbf8ff;
+}
+
+.category-admin__emoji {
+  background: #ffffff;
+}
+
+.category-admin__bar span {
+  background: var(--brand);
+}
+
+/* ---------- Курьер ---------- */
+
+.courier-shell {
+  background: #f8f6fc;
+}
+
+.courier-header__badge {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+.courier-nav a.is-active {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+.delivery-card {
+  border-radius: 16px;
+}
+
+.delivery-address__icon {
+  background: var(--brand);
+}
+
+.delivery-card__footer {
+  background: #fbf8ff;
+}
+
+/* ---------- Быстрый выбор адреса ---------- */
+
+.address-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.quick-addresses {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.quick-addresses__label {
+  margin-bottom: 2px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.quick-address {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: #ffffff;
+  color: var(--ink-2);
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 1.35;
+  text-align: left;
+  transition:
+    border-color 0.18s ease,
+    background-color 0.18s ease;
+}
+
+.quick-address:hover,
+.quick-address.is-selected {
+  border-color: var(--brand);
+  background: var(--brand-softer);
+}
+
+.quick-address__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  flex: 0 0 auto;
+  border-radius: 8px;
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+.quick-address__text {
+  flex: 1;
+}
+
+.quick-address__arrow {
+  flex: 0 0 auto;
+  color: var(--muted-2);
+}
+
+.quick-address:hover .quick-address__arrow,
+.quick-address.is-selected .quick-address__arrow {
+  color: var(--brand);
+}
+
+/* ---------- Небольшая адаптация упрощённой темы ---------- */
+
+@media (max-width: 1024px) {
+  .hero__visual {
+    display: none;
+  }
+
+  .promo-banner {
+    grid-template-columns: 1fr;
+  }
+
+  .promo-banner__visual {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .section {
+    padding: 48px 0;
+  }
+
+  .hero {
+    padding: 38px 0 50px;
+  }
+
+  .hero__title {
+    font-size: 40px;
+  }
+
+  .promo-banner {
+    padding: 28px 22px;
+  }
+
+  .promo-banner h2 {
+    font-size: 25px;
+  }
+
+  .category-card {
+    min-height: 82px;
+  }
+}
